@@ -1,0 +1,4 @@
+interface:
+  display_name: "务实编程"
+  short_description: "先复用已有实现，再用最小改动解决根因，审查时给出具体反例"
+  default_prompt: "请用 $pragmatic-programming 检查这次改动，指出可以复用或删除的代码，并用具体场景说明哪些保护必须保留。"
